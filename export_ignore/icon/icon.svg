@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 512 512"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="icon.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     inkscape:document-units="px"
+     inkscape:showpageshadow="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:zoom="0.8125"
+     inkscape:cx="224.61539"
+     inkscape:cy="304"
+     inkscape:window-width="1408"
+     inkscape:window-height="823"
+     inkscape:window-x="0"
+     inkscape:window-y="229"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer_folders" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Box"
+     id="layer_box">
+    <rect
+       inkscape:label="box"
+       id="box"
+       x="4"
+       y="4"
+       width="504"
+       height="504"
+       rx="48"
+       fill="#224965"
+       stroke="#202531"
+       stroke-width="8"
+       stroke-linejoin="round" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Folders"
+     id="layer_folders">
+    <g
+       inkscape:label="Folder back"
+       id="folder_back">
+      <path
+         inkscape:label="back"
+         id="folder_back_body"
+         d="M 206,40 H 288 L 318,70 H 458 Q 472,70 472,84 V 246 Q 472,260 458,260 H 206 Q 192,260 192,246 V 54 Q 192,40 206,40 Z"
+         fill="#8d97a6"
+         stroke="#202531"
+         stroke-width="8"
+         stroke-linejoin="round" />
+      <rect
+         inkscape:label="front"
+         id="folder_back_front"
+         x="192"
+         y="98"
+         width="280"
+         height="162"
+         rx="14"
+         fill="#a3acb9"
+         stroke="#202531"
+         stroke-width="8"
+         style="display:none" />
+    </g>
+    <g
+       inkscape:label="Folder middle"
+       id="folder_middle">
+      <path
+         inkscape:label="back"
+         id="folder_middle_body"
+         d="M 130,146 H 212 L 242,176 H 382 Q 396,176 396,190 V 352 Q 396,366 382,366 H 130 Q 116,366 116,352 V 160 Q 116,146 130,146 Z"
+         fill="#b0b8c4"
+         stroke="#202531"
+         stroke-width="8"
+         stroke-linejoin="round" />
+      <rect
+         inkscape:label="front"
+         id="folder_middle_front"
+         x="116"
+         y="204"
+         width="280"
+         height="162"
+         rx="14"
+         fill="#c6ccd5"
+         stroke="#202531"
+         stroke-width="8"
+         style="display:none" />
+    </g>
+    <g
+       inkscape:label="Folder front"
+       id="folder_front">
+      <path
+         inkscape:label="back"
+         id="folder_front_body"
+         d="m 54,252 h 82 l 30,30 h 140 q 14,0 14,14 v 162 q 0,14 -14,14 H 54 Q 40,472 40,458 V 266 q 0,-14 14,-14 z"
+         fill="#d0d4da"
+         stroke="#202531"
+         stroke-width="8"
+         stroke-linejoin="round"
+         style="display:inline" />
+      <rect
+         inkscape:label="front"
+         id="folder_front_front"
+         x="40"
+         y="310"
+         width="280"
+         height="162"
+         rx="14"
+         fill="#e8e8e8"
+         stroke="#202531"
+         stroke-width="8"
+         style="display:none" />
+    </g>
+  </g>
+</svg>

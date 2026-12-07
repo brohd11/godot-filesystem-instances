@@ -27,6 +27,7 @@ You can instance multiple windows, splits, tabs. Pin folders as the root of the 
 - Places/favorites side bar
 - Item selected signal can be used with other plugins
 - Panel system can host any scene or script
+- Context menu plugins for paths outside `res://`
 
 ## Install
 

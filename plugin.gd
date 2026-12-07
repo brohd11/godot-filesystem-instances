@@ -64,9 +64,10 @@ func _exit_tree() -> void:
 
 func _on_tool_menu_pressed():
 	var plugin_split_panel = PluginSplitPanel.new()
-	var ins = dm_instance_manager.new_freeable_dock_manager(plugin_split_panel, DockManager.DOCK_SLOT_NONE)
+	var ins = dm_instance_manager.new_freeable_dock_manager(plugin_split_panel, DockManager.DOCK_SLOT_NONE, false)
 	ins.allow_scene_reload = true
-	
+	ins.window_always_on_top = false
+	ins.add_to_tree()
 	var layout_data = EditorPanelSingleton.get_layout("FileSystem")
 	plugin_split_panel.load_layout(layout_data.get("layout"))
 
@@ -80,8 +81,10 @@ func new_window(data:Dictionary):
 	layout.add_panel(PluginTabContainer.get_scene_path(), tab_data.get_data())
 	
 	var plugin_split_panel = PluginSplitPanel.new()
-	var ins = dm_instance_manager.new_freeable_dock_manager(plugin_split_panel, DockManager.DOCK_SLOT_NONE)
+	var ins = dm_instance_manager.new_freeable_dock_manager(plugin_split_panel, DockManager.DOCK_SLOT_NONE, false)
 	ins.allow_scene_reload = true
+	ins.window_always_on_top = false
+	ins.add_to_tree()
 	plugin_split_panel.load_layout(layout)
 
 func new_split(calling_node:Node, direction:String, data:Dictionary):
